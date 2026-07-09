@@ -1,0 +1,51 @@
+# Web API
+fastapi
+uvicorn[standard]
+
+# Data Processing
+pandas
+numpy
+
+# Delta Exchange
+delta-rest-client
+
+# HTTP & WebSocket
+httpx
+websockets
+
+# Redis
+redis
+
+# Environment
+python-dotenv
+
+# Validation
+pydantic
+pydantic-settings
+
+# Database (optional, if you later store backtests)
+sqlalchemy
+alembic
+
+# Technical Indicators
+pandas-ta
+
+# Plotting & Reports
+plotly
+matplotlib
+
+# Fast JSON
+orjson
+
+# Logging
+loguru
+
+# Async utilities
+aiofiles
+tenacity
+
+# Testing
+pytest
+pytest-asyncio
+
+requests
